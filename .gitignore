@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.idea/
+.bedrock_agentcore/
+.bedrock_agentcore.yaml
+uv.lock
+agentcore_crash_course.egg-info
